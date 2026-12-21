@@ -3,7 +3,17 @@ kind: Component
 metadata:
   name: spect
   description: Type specification extensions for Elixir.
-  tags: []
+  annotations:
+    prima.it/library-adoption: |
+      {
+        "entityFilter": {
+          "kind": "Component",
+          "type": ["service", "custom", "web", "library"]
+        },
+        "scanFiles": ["mix.exs"],
+        "dependencies": ["spect"],
+        "parser": "mix"
+      }
 spec:
   type: library
   lifecycle: production
